@@ -1,0 +1,31 @@
+ansible_host: app.agentdome.ai
+ansible_user: deploy
+smtp_relay: mail.agentdome.ai
+ansible_ssh_private_key: |
+  -----BEGIN RSA PRIVATE KEY-----
+  MIIEowIBAAKCAQEAzvgmXtZfPNpE5i3WdMhzYgZpMa0DD89Oh7QLMxQLBVpRglii
+  VMf4BWF3FNzV0VJMypqBzhKMY5Gx/dgkh3x9Q9i1xOcX4Onqh4uLaTfzckvq9xED
+  U2lkMVmi9g4DUFP9heHxoiI15ocm2hATwR/0rOdue2MTP/xOGgIi3zols+rRgmzq
+  dbfdNi8ch8Uzdy0NurUC/brGtSpQbwTZBIUcjgawkGj6dhJvJPnbE+Aw44TMm+/c
+  Xwt0LHNzWm7GzI8W75Euu9eFg+OZcUE9sPtJrJFduhyc9abfII4/Od0gcghCkcqq
+  yCTmv/KFithKDzNH0k8Bb1krSMJZUyKNaB1AbQIDAQABAoIBAAxg96yK7lHNrTrG
+  KZI9DfeiMgb8VddLeyMvL89Lhtg4XXEqG3VuK2Wo/W4UQj6diUXB5XsdjWOEKozn
+  8VFgLv7QlpiTCNDVNMeMH1e49rjSlRhXXmdOAaXY+l/0mRqkF2D7UVA08xvZYAfB
+  V+kgX+o6gldjZtqYHNS95XeL+wbObDibhlb02hGddVOkWaQG1OKd6ecKpfedOIYs
+  6eKVe+4Kyc068lh5v5vI05fTbSTB0oJ3avZs4p2fbr6T1RoYIK/5eq2jIYXn4tdC
+  ryqkNb2EFS3f7rXCpxQCI0cZeUmxrNJtvjosUzz+VIO0L1Zk/f7zAH+4/eK8il0h
+  rsauAtkCgYEA/DgDHoidv7cjbJuRrqcDSOLTr7GtrXHchxGS21xRzNeJ79vfUTBG
+  MQ2MjQkxk6jIdoB/eV4Csp1eybvGSOPdhvQBWfIG41ZEJp14c/WBqmgW5LmXzSsV
+  YGSfC7vRxuJ+tTnG9uQKhp2XEFWYJ10LaLQ9TR+y5y63b0iBHmGeemUCgYEA0hJ5
+  q6Gn968MBH4w2vL5sKIT39CpDx9nUFoRzRlXvL8knELInYnHmZr7gnnWxAMDDMs5
+  9Iq8C+XXn1lb4zGUyosBSBHZLb5wIadB5PY2o0kgguY5X229HdX2du0SXJpdausj
+  Uat5wCsjFAYqRSywYJD3Z20fERArVZBNKCPZiWkCgYAUHLtS8f3yTb5LaNRjIvpG
+  E6BhwD9jN1MoiiQ1zdTQCtf7AoN6S+ks/DGbBYKojar+mBySJwb8C0SFva2AHnuJ
+  yWdaLsyR0E067w+t34PpfMdmkc4jFC5uM1fjbaS6wVDtTqApC+Iy/doP+WNasDa6
+  sLS6s65mdPk3rIZvT8V9aQKBgB+VMX+xTSx6v8bJJhU05H8+ztgeadxhL0owUG7S
+  eZNh9WIc1EaDGWQpndiO8tADV+kLgMoYNY9gXduSNrNgl+sfnPC15j3vXLJikBCZ
+  R7ui2eV0MXn8aKtcqLJWkCUl/BeABI5ZxnMyyRJQnvhJcLcD9H4zNLF/CdTSXhdD
+  1IfJAoGBANCuhk0WVO3Xp3od0TeUPJT2CBv+pnB1J87o+wCSagqjVpBqiOw9E7rM
+  PYJIoqguHNW83pNA8uQ9qwOlWHjJczgqZSu0nCrVvjoroTxNOanwUjl7cOJXjlRN
+  IBGG29bjhLlyJibBQKlKJUH928rqTDVxobsmNvaVUI5Loim8taQQ
+  -----END RSA PRIVATE KEY-----
